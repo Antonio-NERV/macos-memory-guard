@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-[v1.0.0](https://github.com/Antonio-NERV/macos-memory-guard/releases/tag/v1.0.0) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/macos-memory-guard/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657160](https://doi.org/10.5281/zenodo.25657160) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
 
 几项离线计算共用一台 Mac 时，下一块工作应该继续还是等一等？这个工具读取按时间排列的内存估计值，逐条给出建议。它从 macOS 本地工作流程中提炼规则，用合成案例重新实现。**默认离线模拟**，演示和回放均不读取系统状态。另有需明确开启的 macOS 只读适配器。两种模式都不会启动命令、发送信号、保存进度或修改设置，无法保证系统不崩溃。
 

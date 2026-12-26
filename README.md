@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[v1.0.0](https://github.com/Antonio-NERV/macos-memory-guard/releases/tag/v1.0.0) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/macos-memory-guard/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657160](https://doi.org/10.5281/zenodo.25657160) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
 
 When several offline jobs share a Mac, how could a scheduler defer the next chunk of work? This **offline policy simulator** turns an ordered sequence of memory estimates into advice. It is inspired by a local macOS workflow, rewritten for portable, synthetic testing. The default demo and replay never sample a machine. A separate opt-in macOS adapter reads system counters. Neither mode launches commands, sends signals, saves checkpoints or changes settings. It cannot prevent a crash.
 
