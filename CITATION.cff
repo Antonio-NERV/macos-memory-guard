@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the archived version and specify the component used."
+title: "macOS Memory Guard: A replayable memory-pressure advisor for batch workloads"
+type: software
+version: "1.0.0"
+date-released: 2026-12-26
+authors:
+  - name: "Network Observatory"
+repository-code: "https://github.com/Antonio-NERV/macos-memory-guard"
+license: MIT
+keywords:
+  - macos
+  - memory-management
+  - python
+  - batch-processing
+  - monitoring

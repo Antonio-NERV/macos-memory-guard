@@ -1,0 +1,20 @@
+{
+  "title": "macOS Memory Guard: A replayable memory-pressure advisor for batch workloads",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Network Observatory"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "macos",
+    "memory-management",
+    "python",
+    "batch-processing",
+    "monitoring"
+  ],
+  "description": "A standard-library Python advisor for chunked work with synthetic replay, a CSV interface and an opt-in, bounded macOS counter reader. It issues recommendations only and never controls running processes. All 21 bundled tests use synthetic or simulated inputs. Live behavior and real workload benefits have not been validated. Bilingual documentation in English and Chinese. Published under the project pseudonym Network Observatory. OpenAI Codex assisted with preparation, programming, testing and translation. No live experiments were performed for this release."
+}
